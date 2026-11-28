@@ -4,7 +4,6 @@
 
 
 ![Triplus welcome](/public/github-images/welcome.png)
-![Triplus home](/public/github-images/home.png)
 ![Triplus admin-home](/public/github-images/admin-home.png)
 ![Triplus admin-company-info](/public/github-images/admin-company-info.png)
 ![Triplus admin-hero](/public/github-images/admin-hero.png)
