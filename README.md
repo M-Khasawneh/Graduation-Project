@@ -2,17 +2,9 @@
 
 <div align="center">
 
-![Triplus Logo](/public/github-images/logo.png)
+
 ![Triplus welcome](/public/github-images/welcome.png)
-![Triplus login](/public/github-images/login.png)
-![Triplus admin-login](/public/github-images/admin-login.png)
-![Triplus register](/public/github-images/register.png)
 ![Triplus home](/public/github-images/home.png)
-![Triplus chatbot](/public/github-images/chatbot.png)
-![Triplus contact-us](/public/github-images/contact-us.png)
-![Triplus about-us](/public/github-images/about-us.png)
-![Triplus offer](/public/github-images/offer.png)
-![Triplus profile](/public/github-images/profile.png)
 ![Triplus admin-home](/public/github-images/admin-home.png)
 ![Triplus admin-company-info](/public/github-images/admin-company-info.png)
 ![Triplus admin-hero](/public/github-images/admin-hero.png)
@@ -21,7 +13,6 @@
 ![Triplus admin-package](/public/github-images/admin-package.png)
 ![Triplus admin-destination](/public/github-images/admin-destination.png)
 ![Triplus admin-offer](/public/github-images/admin-offer.png)
-![Triplus admin-profile](/public/github-images/admin-profile.png)
 
 [![React](https://img.shields.io/badge/React-18.x-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactjs.org)
 [![Inertia.js](https://img.shields.io/badge/Inertia.js-Latest-9553E9?style=for-the-badge&logo=inertia&logoColor=white)](https://inertiajs.com)
